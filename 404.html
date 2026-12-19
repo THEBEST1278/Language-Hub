@@ -4,19 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learn by Ear</title>
-  <link rel="stylesheet" href="/style.css">
-  <script src="/languages.js"></script>
   <script>
-    // Short addresses: /russian, /ru, /chinese… go straight to that course (keeping anything after it,
-    // so /russian/dana opens Dana's personal link). Anything else goes back to the language list.
+    // The hub lives at /Language-Hub/ (or at the root, if the repository is ever renamed to
+    // THEBEST1278.github.io). Find where, then load the course list from there.
+    window.HUB = /^\/language-hub(\/|$)/i.test(location.pathname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+    document.write('<script src="' + window.HUB + 'languages.js"><\/script>');
+  </script>
+  <script>
+    // Short addresses with more after them: /Language-Hub/russian/dana opens Dana's personal link in the
+    // Russian course. (/Language-Hub/russian alone is a page of its own, made by make_shortcuts.js.)
+    // Anything else goes back to the language list.
     (() => {
-      const [first, ...rest] = location.pathname.split('/').filter(Boolean);
-      const want = decodeURIComponent(first || '').toLowerCase();
-      const l = (window.LANGUAGES || []).find(l => [l.code, l.name, l.native, ...(l.also || [])].some(n => n.toLowerCase().replace(/\s+/g, '-') === want || n.toLowerCase() === want));
-      const tail = rest.length ? rest.join('/') : '';
-      location.replace(l ? `/${l.path}/${tail}${location.search}${location.hash}` : '/');
+      const parts = location.pathname.slice(window.HUB.length).split('/').filter(Boolean);
+      const want = decodeURIComponent(parts[0] || '').toLowerCase();
+      const norm = n => n.toLowerCase().replace(/\s+/g, '-');
+      const l = (window.LANGUAGES || []).find(l => [l.code, l.name, l.native, ...(l.also || []), ...l.name.split(' ')].some(n => norm(n) === want));
+      location.replace(l ? `/${l.path}/${parts.slice(1).join('/')}${location.search}${location.hash}` : window.HUB);
     })();
   </script>
 </head>
-<body><p style="text-align:center;padding:40px">Taking you to <a href="/">Learn by Ear</a>…</p></body>
+<body><p style="text-align:center;padding:40px;font-family:system-ui,sans-serif">Taking you to <a href="/Language-Hub/">Learn by Ear</a>…</p></body>
 </html>

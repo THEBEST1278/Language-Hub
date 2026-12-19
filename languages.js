@@ -13,4 +13,6 @@ window.LANGUAGES = [
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style' },
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'] },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
+  // A course for Spanish speakers: its page and narrator are in Spanish.
+  { code: 'en', name: 'English', native: 'Para hispanohablantes', nativeLang: 'es', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['ingles', 'inglés', 'aprende-ingles'] },
 ];

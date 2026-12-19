@@ -10,17 +10,18 @@ for (const l of window.LANGUAGES) {
   for (const n of names) {
     if (!/^[a-z-]+$/.test(n)) continue;
     const to = `/${l.path}/`;
+    const title = l.title || `Learn ${l.name} by Ear`;
     fs.mkdirSync(n, { recursive: true });
     fs.writeFileSync(`${n}/index.html`, `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Learn ${l.name} by Ear</title>
+  <title>${title}</title>
   <meta http-equiv="refresh" content="0; url=${to}">
   <link rel="canonical" href="${to}">
   <script>location.replace(${JSON.stringify(to)} + location.search + location.hash);</script>
 </head>
-<body><p>Taking you to <a href="${to}">Learn ${l.name} by Ear</a>…</p></body>
+<body><p>Taking you to <a href="${to}">${title}</a>…</p></body>
 </html>
 `);
     made.push(n);

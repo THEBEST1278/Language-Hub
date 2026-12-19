@@ -68,7 +68,7 @@
           <img src="icons/${l.code}.png" alt="" width="56" height="56" loading="lazy">
           <span class="names">
             <b>${l.name}</b>
-            <span class="native" lang="${l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.native}</span>
+            <span class="native" lang="${l.nativeLang || l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.native}</span>
           </span>
           <span class="greet" lang="${l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.hello}</span>`;
         a.addEventListener('click', () => store.set(l.code));

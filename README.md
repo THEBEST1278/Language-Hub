@@ -4,7 +4,8 @@ The home page for the free, audio-first language courses at **thebest1278.github
 and you go to its course; each course is its own repository and its own site.
 
 - `languages.js`: the list of courses. To add one, add a line (code, names, hello, colour, repository)
-  and put its 192×192 icon in `icons/<code>.png`.
+  and put its 192×192 icon in `icons/<code>.png`. A course for speakers of another language can set
+  `nativeLang` (the language of its second line) and `title` (its name on the short-address pages).
 - Short addresses: `thebest1278.github.io/Language-Hub/russian` (or `/ru`, `/chinese`, `/brazilian`…) goes to that
   course. Each is a small redirect page in its own folder, made from `languages.js` by
   `node make_shortcuts.js` (run it after adding a course); `shortcuts.txt` lists them. `404.html` catches

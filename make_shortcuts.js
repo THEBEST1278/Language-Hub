@@ -1,0 +1,30 @@
+// Writes a small redirect page for every short address (/russian, /ru, /chinese…), so they work as real
+// pages. Run after changing languages.js:   node make_shortcuts.js
+const fs = require('fs');
+global.window = {};
+require('./languages.js');
+const made = [];
+for (const l of window.LANGUAGES) {
+  const names = new Set([l.code, l.name, ...(l.also || [])].map(n => n.toLowerCase().replace(/\s+/g, '-')));
+  if (l.name.includes(' ')) for (const w of l.name.toLowerCase().split(' ')) names.add(w);
+  for (const n of names) {
+    if (!/^[a-z-]+$/.test(n)) continue;
+    const to = `/${l.path}/`;
+    fs.mkdirSync(n, { recursive: true });
+    fs.writeFileSync(`${n}/index.html`, `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Learn ${l.name} by Ear</title>
+  <meta http-equiv="refresh" content="0; url=${to}">
+  <link rel="canonical" href="${to}">
+  <script>location.replace(${JSON.stringify(to)} + location.search + location.hash);</script>
+</head>
+<body><p>Taking you to <a href="${to}">Learn ${l.name} by Ear</a>…</p></body>
+</html>
+`);
+    made.push(n);
+  }
+}
+fs.writeFileSync('shortcuts.txt', made.sort().join('\n') + '\n');
+console.log(made.length, 'short addresses:', made.join(' '));

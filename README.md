@@ -5,8 +5,10 @@ and you go to its course; each course is its own repository and its own site.
 
 - `languages.js`: the list of courses. To add one, add a line (code, names, hello, colour, repository)
   and put its 192×192 icon in `icons/<code>.png`.
-- `404.html`: short addresses. `thebest1278.github.io/russian` (or `/ru`, `/chinese`, `/brazilian`…)
-  goes to that course, and `/russian/dana` opens Dana's personal link there.
+- Short addresses: `thebest1278.github.io/russian` (or `/ru`, `/chinese`, `/brazilian`…) goes to that
+  course. Each is a small redirect page in its own folder, made from `languages.js` by
+  `node make_shortcuts.js` (run it after adding a course); `shortcuts.txt` lists them. `404.html` catches
+  the rest, such as `/russian/dana` for Dana's personal link.
 - The page remembers the last language picked on a device and offers it at the top.
 
 ## Publishing at thebest1278.github.io
@@ -17,7 +19,5 @@ Pages › Deploy from a branch › `main` / root). The courses keep their addres
 (`thebest1278.github.io/Learn-Russian-Pimsleur-Style/`), because a project site's path always wins over
 the user site.
 
-Under its current name it also works, at `thebest1278.github.io/Language-Hub/`, but the short addresses
-in `404.html` only work from the root.
 
 Course content: CC BY-SA 4.0, built on [Learn Thai by Ear](https://github.com/NewhopeLaw/learn-thai) by NewhopeLaw.

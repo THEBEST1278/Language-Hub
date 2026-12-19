@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Learn by Ear</title>
+  <meta name="description" content="Free audio-first language courses: listen, recall out loud, and review with spaced repetition. Pick a language to start.">
+  <meta name="theme-color" content="#25285e">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hello" aria-hidden="true">
+      <span>Hello</span><span lang="es">Hola</span><span lang="he" dir="rtl">שָׁלוֹם</span><span lang="ja">こんにちは</span><span lang="sw">Habari</span><span lang="ru">Привет</span><span lang="fr">Bonjour</span><span lang="zh">你好</span>
+    </div>
+    <h1>Learn a language <em>by ear</em></h1>
+    <p class="lede">Free courses that teach the way children learn: listen, say it out loud, and hear it again just before you'd forget. No reading needed to start.</p>
+  </header>
+
+  <main>
+    <a id="continue" class="continue" hidden>
+      <img alt="" width="44" height="44">
+      <span><small>Continue where you left off</small><b></b></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <div class="bar">
+      <h2>Choose a language</h2>
+      <input id="search" type="search" placeholder="Search" aria-label="Search languages" autocomplete="off">
+    </div>
+    <ul id="languages" class="grid"></ul>
+    <p id="none" class="muted center" hidden>No language matches that. More are on the way.</p>
+
+    <section class="how">
+      <h2>How every course works</h2>
+      <ol>
+        <li><b>Words</b><span>Audio flashcards. Hear a phrase, say it out loud, and it comes back just before you'd forget it. About 15 minutes a day.</span></li>
+        <li><b>Talk</b><span>A hands-free conversation lesson for each unit, 20 to 30 minutes. Good for a walk or a drive.</span></li>
+        <li><b>Listen</b><span>Ear training the app marks for you: the sounds, tones or stress that are hardest for English speakers.</span></li>
+        <li><b>Your link</b><span>Progress syncs between your phone and computer through a personal link. No account, no password.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built on <a href="https://github.com/NewhopeLaw/learn-thai">Learn Thai by Ear</a> by NewhopeLaw. Course content CC BY-SA 4.0.</p>
+  </footer>
+
+  <script src="languages.js"></script>
+  <script>
+    (() => {
+      const KEY = 'language-hub-last';
+      const list = document.getElementById('languages');
+      const url = l => '/' + l.path + '/';
+      const store = { get() { try { return localStorage.getItem(KEY); } catch { return null; } }, set(v) { try { localStorage.setItem(KEY, v); } catch {} } };
+
+      for (const l of window.LANGUAGES) {
+        const li = document.createElement('li');
+        li.dataset.search = [l.name, l.native, l.hello, ...(l.also || [])].join(' ').toLowerCase();
+        const a = document.createElement('a');
+        a.className = 'lang';
+        a.href = url(l);
+        a.style.setProperty('--c', l.color);
+        a.innerHTML = `
+          <img src="icons/${l.code}.png" alt="" width="56" height="56" loading="lazy">
+          <span class="names">
+            <b>${l.name}</b>
+            <span class="native" lang="${l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.native}</span>
+          </span>
+          <span class="greet" lang="${l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.hello}</span>`;
+        a.addEventListener('click', () => store.set(l.code));
+        li.append(a);
+        list.append(li);
+      }
+
+      // The last language chosen on this device, one tap away.
+      const last = window.LANGUAGES.find(l => l.code === store.get());
+      if (last) {
+        const c = document.getElementById('continue');
+        c.href = url(last);
+        c.style.setProperty('--c', last.color);
+        c.querySelector('img').src = `icons/${last.code}.png`;
+        c.querySelector('b').textContent = last.name;
+        c.hidden = false;
+      }
+
+      const search = document.getElementById('search');
+      search.addEventListener('input', () => {
+        const q = search.value.trim().toLowerCase();
+        let shown = 0;
+        for (const li of list.children) { const hit = !q || li.dataset.search.includes(q); li.hidden = !hit; shown += hit; }
+        document.getElementById('none').hidden = shown > 0;
+      });
+      search.addEventListener('keydown', e => {
+        if (e.key !== 'Enter') return;
+        const first = [...list.children].find(li => !li.hidden);
+        if (first) first.querySelector('a').click();
+      });
+    })();
+  </script>
+</body>
+</html>

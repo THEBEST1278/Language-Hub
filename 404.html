@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn by Ear</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/languages.js"></script>
+  <script>
+    // Short addresses: /russian, /ru, /chinese… go straight to that course (keeping anything after it,
+    // so /russian/dana opens Dana's personal link). Anything else goes back to the language list.
+    (() => {
+      const [first, ...rest] = location.pathname.split('/').filter(Boolean);
+      const want = decodeURIComponent(first || '').toLowerCase();
+      const l = (window.LANGUAGES || []).find(l => [l.code, l.name, l.native, ...(l.also || [])].some(n => n.toLowerCase().replace(/\s+/g, '-') === want || n.toLowerCase() === want));
+      const tail = rest.length ? rest.join('/') : '';
+      location.replace(l ? `/${l.path}/${tail}${location.search}${location.hash}` : '/');
+    })();
+  </script>
+</head>
+<body><p style="text-align:center;padding:40px">Taking you to <a href="/">Learn by Ear</a>…</p></body>
+</html>

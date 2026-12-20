@@ -1,4 +1,6 @@
 aprende-ingles
+ar
+arabic
 bangla
 bengali
 bn
@@ -7,6 +9,8 @@ brazilian
 burundi
 chinese
 de
+egyptian
+egyptian-arabic
 en
 english
 es
@@ -29,6 +33,7 @@ lithuanian
 lt
 mandarin
 mandarin-chinese
+masri
 pl
 polish
 polski

@@ -27,8 +27,14 @@
       <span class="arrow" aria-hidden="true">→</span>
     </a>
 
+    <div class="from" role="group" aria-labelledby="from-label">
+      <span id="from-label">I speak</span>
+      <button type="button" data-from="en" lang="en">English</button>
+      <button type="button" data-from="es" lang="es">Español</button>
+    </div>
+
     <div class="bar">
-      <h2>Choose a language</h2>
+      <h2 id="choose">Choose a language</h2>
       <input id="search" type="search" placeholder="Search" aria-label="Search languages" autocomplete="off">
     </div>
     <ul id="languages" class="grid"></ul>
@@ -52,14 +58,22 @@
   <script src="languages.js"></script>
   <script>
     (() => {
-      const KEY = 'language-hub-last';
+      const KEY = 'language-hub-last', FROM_KEY = 'language-hub-from';
       const list = document.getElementById('languages');
       const url = l => '/' + l.path + '/';
-      const store = { get() { try { return localStorage.getItem(KEY); } catch { return null; } }, set(v) { try { localStorage.setItem(KEY, v); } catch {} } };
+      const keep = k => ({ get() { try { return localStorage.getItem(k); } catch { return null; } }, set(v) { try { localStorage.setItem(k, v); } catch {} } });
+      const store = keep(KEY), fromStore = keep(FROM_KEY);
+      const fromOf = l => l.from || 'en';
+      // The words around the list, in the language the visitor speaks.
+      const UI = {
+        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off' },
+        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste' },
+      };
 
       for (const l of window.LANGUAGES) {
         const li = document.createElement('li');
         li.dataset.search = [l.name, l.native, l.hello, ...(l.also || [])].join(' ').toLowerCase();
+        li.dataset.from = fromOf(l);
         const a = document.createElement('a');
         a.className = 'lang';
         a.href = url(l);
@@ -67,7 +81,7 @@
         a.innerHTML = `
           <img src="icons/${l.code}.png" alt="" width="56" height="56" loading="lazy">
           <span class="names">
-            <b>${l.name}</b>
+            <b${l.from ? ` lang="${l.from}"` : ''}>${l.name}</b>
             <span class="native" lang="${l.nativeLang || l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.native}</span>
           </span>
           <span class="greet" lang="${l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.hello}</span>`;
@@ -87,13 +101,36 @@
         c.hidden = false;
       }
 
+      // Which group of courses shows: English (courses for English speakers) or Español.
+      // Search looks through every course, so typing "inglés" or "russian" finds it from either group.
       const search = document.getElementById('search');
-      search.addEventListener('input', () => {
+      const fromButtons = document.querySelectorAll('.from button');
+      const saved = fromStore.get();
+      let from = UI[saved] ? saved : (/^es\b/i.test(navigator.language || '') ? 'es' : 'en');
+      const filter = () => {
         const q = search.value.trim().toLowerCase();
         let shown = 0;
-        for (const li of list.children) { const hit = !q || li.dataset.search.includes(q); li.hidden = !hit; shown += hit; }
+        for (const li of list.children) {
+          const hit = q ? li.dataset.search.includes(q) : li.dataset.from === from;
+          li.hidden = !hit; shown += hit;
+        }
         document.getElementById('none').hidden = shown > 0;
-      });
+      };
+      const setFrom = f => {
+        from = f;
+        const t = UI[f];
+        document.getElementById('from-label').textContent = t.label;
+        document.getElementById('choose').textContent = t.choose;
+        search.placeholder = t.search;
+        search.setAttribute('aria-label', t.searchLabel);
+        document.getElementById('none').textContent = t.none;
+        document.querySelector('#continue small').textContent = t.cont;
+        for (const b of fromButtons) b.setAttribute('aria-pressed', String(b.dataset.from === f));
+        filter();
+      };
+      for (const b of fromButtons) b.addEventListener('click', () => { fromStore.set(b.dataset.from); setFrom(b.dataset.from); });
+      search.addEventListener('input', filter);
+      setFrom(from);
       search.addEventListener('keydown', e => {
         if (e.key !== 'Enter') return;
         const first = [...list.children].find(li => !li.hidden);

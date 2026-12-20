@@ -1,5 +1,6 @@
 // Every course on the hub. path: the course's GitHub repository, which is also where its site lives
 // (thebest1278.github.io/<path>/). Add a line here when a new course is published, and its icon in icons/.
+// from: the language the course is taught in, which picks its group on the hub ('en' when left out).
 window.LANGUAGES = [
   { code: 'es', name: 'Spanish', native: 'Español', hello: 'Hola', color: '#006847', path: 'Learn-Spanish-Pimsleur-Style' },
   { code: 'fr', name: 'French', native: 'Français', hello: 'Bonjour', color: '#1f4bb4', path: 'Learn-French-Pimsleur-Style' },
@@ -17,6 +18,6 @@ window.LANGUAGES = [
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style' },
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'] },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
-  // A course for Spanish speakers: its page and narrator are in Spanish.
-  { code: 'en', name: 'English', native: 'Para hispanohablantes', nativeLang: 'es', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['ingles', 'inglés', 'aprende-ingles'] },
+  // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
+  { code: 'en', from: 'es', name: 'Inglés para hispanohablantes', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'] },
 ];

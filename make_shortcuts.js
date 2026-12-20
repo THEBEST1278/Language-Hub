@@ -5,8 +5,11 @@ global.window = {};
 require('./languages.js');
 const made = [];
 for (const l of window.LANGUAGES) {
-  const names = new Set([l.code, l.name, ...(l.also || [])].map(n => n.toLowerCase().replace(/\s+/g, '-')));
-  if (l.name.includes(' ')) for (const w of l.name.toLowerCase().split(' ')) names.add(w);
+  // A course taught in another language has a name in that language ("Inglés para hispanohablantes"),
+  // so its short addresses come from its code and also only.
+  const own = l.from && l.from !== 'en' ? [] : [l.name];
+  const names = new Set([l.code, ...own, ...(l.also || [])].map(n => n.toLowerCase().replace(/\s+/g, '-')));
+  for (const n of own) if (n.includes(' ')) for (const w of n.toLowerCase().split(' ')) names.add(w);
   for (const n of names) {
     if (!/^[a-z-]+$/.test(n)) continue;
     const to = `/${l.path}/`;

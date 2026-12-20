@@ -53,6 +53,16 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 40px; }
 .continue .arrow { margin-left: auto; font-size: 1.4rem; color: var(--c); }
 .continue[hidden] { display: none; }
 
+/* I speak: English | Español, which group of courses shows */
+.from { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 0 0 18px; }
+.from span { color: var(--muted); margin-right: 4px; }
+.from button {
+  font: inherit; font-weight: 600; color: var(--text); background: var(--card); border: 1px solid var(--border);
+  border-radius: 999px; padding: 7px 16px; cursor: pointer;
+}
+.from button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.from button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 14px; flex-wrap: wrap; }
 h2 { font-size: 1.25rem; margin: 0; }
 #search {

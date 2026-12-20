@@ -23,6 +23,9 @@ lithuanian
 lt
 mandarin
 mandarin-chinese
+pl
+polish
+polski
 portuguese
 pt
 putonghua

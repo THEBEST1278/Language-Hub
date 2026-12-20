@@ -1,4 +1,7 @@
 aprende-ingles
+bangla
+bengali
+bn
 brazil
 brazilian
 burundi

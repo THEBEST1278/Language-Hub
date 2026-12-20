@@ -12,6 +12,7 @@ window.LANGUAGES = [
   { code: 'hi', name: 'Hindi', native: 'हिंदी', hello: 'नमस्ते', color: '#c2410c', path: 'Learn-Hindi-Pimsleur-Style', also: ['hindustani'] },
   { code: 'bn', name: 'Bengali', native: 'বাংলা', hello: 'নমস্কার', color: '#006a4e', path: 'Learn-Bengali-Pimsleur-Style', also: ['bangla'] },
   { code: 'ar', name: 'Egyptian Arabic', native: 'مَصْري', hello: 'أهْلًا', color: '#006c35', path: 'Learn-Arabic-Pimsleur-Style', rtl: true, also: ['arabic', 'egyptian', 'masri'] },
+  { code: 'tr', name: 'Turkish', native: 'Türkçe', hello: 'Merhaba', color: '#c4161c', path: 'Learn-Turkish-Pimsleur-Style', also: ['turkce', 'türkçe'] },
   { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'] },
   { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style' },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'] },

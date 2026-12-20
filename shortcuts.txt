@@ -47,4 +47,7 @@ russian
 spanish
 sw
 swahili
+tr
+turkce
+turkish
 zh

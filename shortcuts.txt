@@ -12,6 +12,9 @@ french
 german
 he
 hebrew
+hi
+hindi
+hindustani
 ingles
 israel
 it

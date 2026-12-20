@@ -8,6 +8,7 @@ window.LANGUAGES = [
   { code: 'pt', name: 'Portuguese', native: 'Português', hello: 'Olá', color: '#0b7a3b', path: 'Portuguese-Learning-Pimsleur-Style', also: ['brazil', 'brazilian'] },
   { code: 'ru', name: 'Russian', native: 'Русский', hello: 'Привет', color: '#1c4a9c', path: 'Learn-Russian-Pimsleur-Style' },
   { code: 'pl', name: 'Polish', native: 'Polski', hello: 'Cześć', color: '#c0102c', path: 'Learn-Polish-Pimsleur-Style', also: ['polski'] },
+  { code: 'hi', name: 'Hindi', native: 'हिंदी', hello: 'नमस्ते', color: '#c2410c', path: 'Learn-Hindi-Pimsleur-Style', also: ['hindustani'] },
   { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'] },
   { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style' },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'] },

@@ -18,6 +18,7 @@
     </div>
     <h1>Learn a language <em>by ear</em></h1>
     <p class="lede">Free courses that teach the way children learn: listen, say it out loud, and hear it again just before you'd forget. No reading needed to start.</p>
+    <p class="lede-more"><a href="#anki" id="anki-jump">Prefer flashcards? Every course is also an Anki deck ↓</a></p>
   </header>
 
   <main>
@@ -47,7 +48,14 @@
         <li><b>Talk</b><span>A hands-free conversation lesson for each unit, 20 to 30 minutes. Good for a walk or a drive.</span></li>
         <li><b>Listen</b><span>Ear training the app marks for you: the sounds, tones or stress that are hardest for English speakers.</span></li>
         <li><b>Your link</b><span>Progress syncs between your phone and computer through a personal link. No account, no password.</span></li>
+        <li><b>Anki</b><span>Rather use Anki? Each course is also a free Anki deck, with a subdeck for every unit, cards both ways and the same audio.</span></li>
       </ol>
+    </section>
+
+    <section class="anki" id="anki">
+      <h2 id="anki-title">Anki decks</h2>
+      <p id="anki-text" class="muted">Already use <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Every course is also a free deck: every phrase, conversation line and letter, a subdeck for each unit, cards both ways, and the same recordings as the site. Download one and open it in Anki. A newer download updates your cards and keeps your progress.</p>
+      <ul id="anki-list" class="decks"></ul>
     </section>
   </main>
 
@@ -66,8 +74,8 @@
       const fromOf = l => l.from || 'en';
       // The words around the list, in the language the visitor speaks.
       const UI = {
-        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off' },
-        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste' },
+        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off', jump: 'Prefer flashcards? Every course is also an Anki deck ↓', ankiTitle: 'Anki decks', ankiText: document.getElementById('anki-text').innerHTML },
+        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste', jump: '¿Prefieres tarjetas? Cada curso también es un mazo de Anki ↓', ankiTitle: 'Mazos de Anki', ankiText: '¿Ya usas <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Cada curso también es un mazo gratis: cada frase, línea de conversación y letra, un submazo por unidad, tarjetas en ambos sentidos y las mismas grabaciones del sitio. Descarga uno y ábrelo en Anki. Una descarga más nueva actualiza tus tarjetas y conserva tu progreso.' },
       };
 
       for (const l of window.LANGUAGES) {
@@ -88,6 +96,19 @@
         a.addEventListener('click', () => store.set(l.code));
         li.append(a);
         list.append(li);
+      }
+
+      // Each course's Anki deck, from its GitHub release (courses without one are left out).
+      const decks = document.getElementById('anki-list');
+      for (const l of window.LANGUAGES.filter(l => l.anki)) {
+        const li = document.createElement('li');
+        li.dataset.from = fromOf(l);
+        const a = document.createElement('a');
+        a.href = `https://github.com/THEBEST1278/${l.path}/releases/download/anki/${l.anki}`;
+        a.style.setProperty('--c', l.color);
+        a.innerHTML = `<img src="icons/${l.code}.png" alt="" width="28" height="28" loading="lazy"><span${l.from ? ` lang="${l.from}"` : ''}>${l.name}</span><small>${l.ankiMB} MB</small>`;
+        li.append(a);
+        decks.append(li);
       }
 
       // The last language chosen on this device, one tap away.
@@ -125,6 +146,11 @@
         search.setAttribute('aria-label', t.searchLabel);
         document.getElementById('none').textContent = t.none;
         document.querySelector('#continue small').textContent = t.cont;
+        document.getElementById('anki-jump').textContent = t.jump;
+        document.getElementById('anki-title').textContent = t.ankiTitle;
+        document.getElementById('anki-text').innerHTML = t.ankiText;
+        // The visitor's own group of decks first.
+        for (const li of [...decks.children].sort((a, b) => (b.dataset.from === f) - (a.dataset.from === f))) decks.append(li);
         for (const b of fromButtons) b.setAttribute('aria-pressed', String(b.dataset.from === f));
         filter();
       };

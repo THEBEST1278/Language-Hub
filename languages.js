@@ -1,24 +1,25 @@
 // Every course on the hub. path: the course's GitHub repository, which is also where its site lives
 // (thebest1278.github.io/<path>/). Add a line here when a new course is published, and its icon in icons/.
+// anki: the file name of the course's Anki deck on its GitHub release 'anki' (ankiMB: its rough size).
 // from: the language the course is taught in, which picks its group on the hub ('en' when left out).
 window.LANGUAGES = [
-  { code: 'es', name: 'Spanish', native: 'Español', hello: 'Hola', color: '#006847', path: 'Learn-Spanish-Pimsleur-Style' },
-  { code: 'fr', name: 'French', native: 'Français', hello: 'Bonjour', color: '#1f4bb4', path: 'Learn-French-Pimsleur-Style' },
-  { code: 'de', name: 'German', native: 'Deutsch', hello: 'Hallo', color: '#1a1a1a', path: 'Learn-German-Pimsleur-Style' },
-  { code: 'it', name: 'Italian', native: 'Italiano', hello: 'Ciao', color: '#00813e', path: 'Learn-Italian-Pimsleur-Style' },
-  { code: 'pt', name: 'Portuguese', native: 'Português', hello: 'Olá', color: '#0b7a3b', path: 'Portuguese-Learning-Pimsleur-Style', also: ['brazil', 'brazilian'] },
-  { code: 'ru', name: 'Russian', native: 'Русский', hello: 'Привет', color: '#1c4a9c', path: 'Learn-Russian-Pimsleur-Style' },
-  { code: 'pl', name: 'Polish', native: 'Polski', hello: 'Cześć', color: '#c0102c', path: 'Learn-Polish-Pimsleur-Style', also: ['polski'] },
-  { code: 'hi', name: 'Hindi', native: 'हिंदी', hello: 'नमस्ते', color: '#c2410c', path: 'Learn-Hindi-Pimsleur-Style', also: ['hindustani'] },
-  { code: 'bn', name: 'Bengali', native: 'বাংলা', hello: 'নমস্কার', color: '#006a4e', path: 'Learn-Bengali-Pimsleur-Style', also: ['bangla'] },
-  { code: 'ar', name: 'Egyptian Arabic', native: 'مَصْري', hello: 'أهْلًا', color: '#006c35', path: 'Learn-Arabic-Pimsleur-Style', rtl: true, also: ['arabic', 'egyptian', 'masri'] },
-  { code: 'tr', name: 'Turkish', native: 'Türkçe', hello: 'Merhaba', color: '#c4161c', path: 'Learn-Turkish-Pimsleur-Style', also: ['turkce', 'türkçe'] },
-  { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'] },
-  { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style' },
-  { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'] },
-  { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style' },
-  { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'] },
+  { code: 'es', name: 'Spanish', native: 'Español', hello: 'Hola', color: '#006847', path: 'Learn-Spanish-Pimsleur-Style', anki: 'Learn-Spanish-by-Ear.apkg', ankiMB: 20 },
+  { code: 'fr', name: 'French', native: 'Français', hello: 'Bonjour', color: '#1f4bb4', path: 'Learn-French-Pimsleur-Style', anki: 'Learn-French-by-Ear.apkg', ankiMB: 20 },
+  { code: 'de', name: 'German', native: 'Deutsch', hello: 'Hallo', color: '#1a1a1a', path: 'Learn-German-Pimsleur-Style', anki: 'Learn-German-by-Ear.apkg', ankiMB: 25 },
+  { code: 'it', name: 'Italian', native: 'Italiano', hello: 'Ciao', color: '#00813e', path: 'Learn-Italian-Pimsleur-Style', anki: 'Learn-Italian-by-Ear.apkg', ankiMB: 25 },
+  { code: 'pt', name: 'Portuguese', native: 'Português', hello: 'Olá', color: '#0b7a3b', path: 'Portuguese-Learning-Pimsleur-Style', also: ['brazil', 'brazilian'], anki: 'Learn-Portuguese-by-Ear.apkg', ankiMB: 20 },
+  { code: 'ru', name: 'Russian', native: 'Русский', hello: 'Привет', color: '#1c4a9c', path: 'Learn-Russian-Pimsleur-Style', anki: 'Learn-Russian-by-Ear.apkg', ankiMB: 25 },
+  { code: 'pl', name: 'Polish', native: 'Polski', hello: 'Cześć', color: '#c0102c', path: 'Learn-Polish-Pimsleur-Style', also: ['polski'], anki: 'Learn-Polish-by-Ear.apkg', ankiMB: 25 },
+  { code: 'hi', name: 'Hindi', native: 'हिंदी', hello: 'नमस्ते', color: '#c2410c', path: 'Learn-Hindi-Pimsleur-Style', also: ['hindustani'], anki: 'Learn-Hindi-by-Ear.apkg', ankiMB: 30 },
+  { code: 'bn', name: 'Bengali', native: 'বাংলা', hello: 'নমস্কার', color: '#006a4e', path: 'Learn-Bengali-Pimsleur-Style', also: ['bangla'], anki: 'Learn-Bengali-by-Ear.apkg', ankiMB: 25 },
+  { code: 'ar', name: 'Egyptian Arabic', native: 'مَصْري', hello: 'أهْلًا', color: '#006c35', path: 'Learn-Arabic-Pimsleur-Style', rtl: true, also: ['arabic', 'egyptian', 'masri'], anki: 'Learn-Egyptian-Arabic-by-Ear.apkg', ankiMB: 30 },
+  { code: 'tr', name: 'Turkish', native: 'Türkçe', hello: 'Merhaba', color: '#c4161c', path: 'Learn-Turkish-Pimsleur-Style', also: ['turkce', 'türkçe'], anki: 'Learn-Turkish-by-Ear.apkg', ankiMB: 25 },
+  { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'], anki: 'Learn-Mandarin-by-Ear.apkg', ankiMB: 20 },
+  { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style', anki: 'Learn-Japanese-by-Ear.apkg', ankiMB: 25 },
+  { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
+  { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },
+  { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
-  { code: 'en', from: 'es', name: 'Inglés para hispanohablantes', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'] },
+  { code: 'en', from: 'es', name: 'Inglés para hispanohablantes', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'], anki: 'Aprende-ingles-de-oido.apkg', ankiMB: 20 },
 ];

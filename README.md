@@ -12,6 +12,10 @@ and you go to its course; each course is its own repository and its own site.
   the rest, such as `/russian/dana` for Dana's personal link.
 - The page remembers the last language picked on a device and offers it at the top.
 
+## Anki decks
+
+Every course except Lithuanian is also an Anki deck, built by a workflow in the course's own repository and published on its GitHub release `anki`. The hub lists them under **Anki decks**, from the `anki` field in `languages.js`.
+
 ## Publishing
 
 The hub is published with GitHub Pages (Settings › Pages › Deploy from a branch › `main` / root) at

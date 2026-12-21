@@ -16,8 +16,8 @@
     <div class="hello" aria-hidden="true">
       <span>Hello</span><span lang="es">Hola</span><span lang="he" dir="rtl">שָׁלוֹם</span><span lang="ja">こんにちは</span><span lang="sw">Habari</span><span lang="ru">Привет</span><span lang="fr">Bonjour</span><span lang="zh">你好</span>
     </div>
-    <h1>Learn a language <em>by ear</em></h1>
-    <p class="lede">Free courses that teach the way children learn: listen, say it out loud, and hear it again just before you'd forget. No reading needed to start.</p>
+    <h1 id="hero-title">Learn a language <em>by ear</em></h1>
+    <p class="lede" id="lede">Free courses that teach the way children learn: listen, say it out loud, and hear it again just before you'd forget. No reading needed to start.</p>
     <p class="lede-more"><a href="#anki" id="anki-jump">Extra review: every course is also an Anki deck ↓</a></p>
   </header>
 
@@ -42,13 +42,15 @@
     <p id="none" class="muted center" hidden>No language matches that. More are on the way.</p>
 
     <section class="how">
-      <h2>How every course works</h2>
-      <ol>
+      <h2 id="how-title">How every course works</h2>
+      <ol id="how-list">
         <li><b>Words</b><span>Audio flashcards. Hear a phrase, say it out loud, and it comes back just before you'd forget it. About 15 minutes a day.</span></li>
-        <li><b>Talk</b><span>A hands-free conversation lesson for each unit, 20 to 30 minutes. Good for a walk or a drive.</span></li>
-        <li><b>Listen</b><span>Ear training the app marks for you: the sounds, tones or stress that are hardest for English speakers.</span></li>
-        <li><b>Your link</b><span>Progress syncs between your phone and computer through a personal link. No account, no password.</span></li>
-        <li><b>Anki</b><span>Rather use Anki? Each course is also a free Anki deck, with a subdeck for every unit, cards both ways and the same audio.</span></li>
+        <li><b>Talk</b><span>A hands-free, Pimsleur-style conversation lesson for each unit, 20 to 30 minutes. Good for a walk or a drive.</span></li>
+        <li><b>Listen</b><span>Ear training the app marks for you: the sounds, tones or stress that are hardest for English speakers, and new sentences built from words you know.</span></li>
+        <li><b>Letters</b><span>The alphabet or writing system, a few letters at a time, then phrases you already know by ear to read aloud, and how the sounds work.</span></li>
+        <li><b>Songs</b><span>Real songs and rhymes, taught line by line. Their key words join your flashcards.</span></li>
+        <li><b>Your link</b><span>Progress syncs between your phone and computer through a personal link. No account, no password. Works offline too.</span></li>
+        <li><b>Anki</b><span>Extra review between lessons: each course is also a free Anki deck, with a subdeck for every unit, cards both ways and the same audio.</span></li>
       </ol>
     </section>
 
@@ -74,8 +76,8 @@
       const fromOf = l => l.from || 'en';
       // The words around the list, in the language the visitor speaks.
       const UI = {
-        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off', jump: 'Extra review: every course is also an Anki deck ↓', ankiTitle: 'Anki decks', ankiText: document.getElementById('anki-text').innerHTML },
-        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste', jump: 'Repaso extra: cada curso también es un mazo de Anki ↓', ankiTitle: 'Mazos de Anki', ankiText: '¿Usas <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Cada curso también es un mazo gratis, para repasar más junto con las lecciones: cada frase, línea de conversación y letra, un submazo por unidad, tarjetas en ambos sentidos y las mismas grabaciones del sitio. Descarga uno y ábrelo en Anki. Una descarga más nueva actualiza tus tarjetas y conserva tu progreso.' },
+        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off', jump: 'Extra review: every course is also an Anki deck ↓', ankiTitle: 'Anki decks', ankiText: document.getElementById('anki-text').innerHTML, hero: document.getElementById('hero-title').innerHTML, lede: document.getElementById('lede').textContent, howTitle: 'How every course works', how: [['Words', "Audio flashcards. Hear a phrase, say it out loud, and it comes back just before you'd forget it. About 15 minutes a day."], ['Talk', 'A hands-free, Pimsleur-style conversation lesson for each unit, 20 to 30 minutes. Good for a walk or a drive.'], ['Listen', 'Ear training the app marks for you: the sounds, tones or stress that are hardest for English speakers, and new sentences built from words you know.'], ['Letters', 'The alphabet or writing system, a few letters at a time, then phrases you already know by ear to read aloud, and how the sounds work.'], ['Songs', 'Real songs and rhymes, taught line by line. Their key words join your flashcards.'], ['Your link', 'Progress syncs between your phone and computer through a personal link. No account, no password. Works offline too.'], ['Anki', 'Extra review between lessons: each course is also a free Anki deck, with a subdeck for every unit, cards both ways and the same audio.']] },
+        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste', jump: 'Repaso extra: cada curso también es un mazo de Anki ↓', ankiTitle: 'Mazos de Anki', ankiText: '¿Usas <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Cada curso también es un mazo gratis, para repasar más junto con las lecciones: cada frase, línea de conversación y letra, un submazo por unidad, tarjetas en ambos sentidos y las mismas grabaciones del sitio. Descarga uno y ábrelo en Anki. Una descarga más nueva actualiza tus tarjetas y conserva tu progreso.', hero: 'Aprende un idioma <em>de oído</em>', lede: 'Cursos gratis que enseñan como aprenden los niños: escucha, dilo en voz alta y vuelve a oírlo justo antes de olvidarlo. No hace falta leer para empezar.', howTitle: 'Cómo funciona cada curso', how: [['Palabras', 'Tarjetas de audio. Oyes una frase, la dices en voz alta y vuelve justo antes de que la olvides. Unos 15 minutos al día.'], ['Conversar', 'Una lección de conversación al estilo Pimsleur para cada unidad, de 20 a 30 minutos, sin tocar nada. Ideal para caminar o manejar.'], ['Escuchar', 'Entrenamiento del oído que la app corrige por ti: los sonidos más difíciles para ti, y frases nuevas hechas con palabras que ya conoces.'], ['Sonidos', 'Los sonidos del idioma y cómo se escriben, unos pocos a la vez, y luego frases que ya conoces de oído para leer en voz alta.'], ['Canciones', 'Canciones y rimas de verdad, enseñadas línea por línea. Sus palabras clave se suman a tus tarjetas.'], ['Tu enlace', 'Tu progreso se sincroniza entre tu teléfono y tu computadora con un enlace personal. Sin cuenta ni contraseña. También funciona sin conexión.'], ['Anki', 'Repaso extra entre lecciones: cada curso también es un mazo gratis de Anki, con un submazo por unidad, tarjetas en ambos sentidos y el mismo audio.']] },
       };
 
       for (const l of window.LANGUAGES) {
@@ -149,6 +151,12 @@
         document.getElementById('anki-jump').textContent = t.jump;
         document.getElementById('anki-title').textContent = t.ankiTitle;
         document.getElementById('anki-text').innerHTML = t.ankiText;
+        document.getElementById('hero-title').innerHTML = t.hero;
+        document.getElementById('lede').textContent = t.lede;
+        document.getElementById('how-title').textContent = t.howTitle;
+        const how = document.getElementById('how-list');
+        how.replaceChildren(...t.how.map(([name, text]) => { const li = document.createElement('li'); li.append(Object.assign(document.createElement('b'), { textContent: name }), Object.assign(document.createElement('span'), { textContent: text })); return li; }));
+        document.documentElement.lang = f;
         // The visitor's own group of decks first.
         for (const li of [...decks.children].sort((a, b) => (b.dataset.from === f) - (a.dataset.from === f))) decks.append(li);
         for (const b of fromButtons) b.setAttribute('aria-pressed', String(b.dataset.from === f));

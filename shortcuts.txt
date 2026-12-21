@@ -16,6 +16,7 @@ egyptian-arabic
 en
 english
 es
+filipino
 fr
 french
 german
@@ -42,6 +43,7 @@ lt
 mandarin
 mandarin-chinese
 masri
+pilipino
 pl
 polish
 polski
@@ -55,7 +57,9 @@ russian
 spanish
 sw
 swahili
+tagalog
 tieng-viet
+tl
 tr
 turkce
 turkish

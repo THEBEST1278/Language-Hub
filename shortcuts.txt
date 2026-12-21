@@ -55,7 +55,10 @@ russian
 spanish
 sw
 swahili
+tieng-viet
 tr
 turkce
 turkish
+vi
+vietnamese
 zh

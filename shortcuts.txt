@@ -17,6 +17,8 @@ es
 fr
 french
 german
+hangeul
+hangul
 he
 hebrew
 hi
@@ -29,6 +31,8 @@ italian
 ja
 japanese
 kirundi
+ko
+korean
 lithuanian
 lt
 mandarin

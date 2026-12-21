@@ -18,7 +18,7 @@
     </div>
     <h1>Learn a language <em>by ear</em></h1>
     <p class="lede">Free courses that teach the way children learn: listen, say it out loud, and hear it again just before you'd forget. No reading needed to start.</p>
-    <p class="lede-more"><a href="#anki" id="anki-jump">Prefer flashcards? Every course is also an Anki deck ↓</a></p>
+    <p class="lede-more"><a href="#anki" id="anki-jump">Extra review: every course is also an Anki deck ↓</a></p>
   </header>
 
   <main>
@@ -54,7 +54,7 @@
 
     <section class="anki" id="anki">
       <h2 id="anki-title">Anki decks</h2>
-      <p id="anki-text" class="muted">Already use <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Every course is also a free deck: every phrase, conversation line and letter, a subdeck for each unit, cards both ways, and the same recordings as the site. Download one and open it in Anki. A newer download updates your cards and keeps your progress.</p>
+      <p id="anki-text" class="muted">Use <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Every course is also a free deck, for extra review alongside the lessons: every phrase, conversation line and letter, a subdeck for each unit, cards both ways, and the same recordings as the site. Download one and open it in Anki. A newer download updates your cards and keeps your progress.</p>
       <ul id="anki-list" class="decks"></ul>
     </section>
   </main>
@@ -74,8 +74,8 @@
       const fromOf = l => l.from || 'en';
       // The words around the list, in the language the visitor speaks.
       const UI = {
-        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off', jump: 'Prefer flashcards? Every course is also an Anki deck ↓', ankiTitle: 'Anki decks', ankiText: document.getElementById('anki-text').innerHTML },
-        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste', jump: '¿Prefieres tarjetas? Cada curso también es un mazo de Anki ↓', ankiTitle: 'Mazos de Anki', ankiText: '¿Ya usas <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Cada curso también es un mazo gratis: cada frase, línea de conversación y letra, un submazo por unidad, tarjetas en ambos sentidos y las mismas grabaciones del sitio. Descarga uno y ábrelo en Anki. Una descarga más nueva actualiza tus tarjetas y conserva tu progreso.' },
+        en: { label: 'I speak', choose: 'Choose a language', search: 'Search', searchLabel: 'Search languages', none: 'No language matches that. More are on the way.', cont: 'Continue where you left off', jump: 'Extra review: every course is also an Anki deck ↓', ankiTitle: 'Anki decks', ankiText: document.getElementById('anki-text').innerHTML },
+        es: { label: 'Hablo', choose: 'Elige un idioma', search: 'Buscar', searchLabel: 'Buscar idiomas', none: 'Ningún idioma coincide. Vienen más.', cont: 'Sigue donde lo dejaste', jump: 'Repaso extra: cada curso también es un mazo de Anki ↓', ankiTitle: 'Mazos de Anki', ankiText: '¿Usas <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>? Cada curso también es un mazo gratis, para repasar más junto con las lecciones: cada frase, línea de conversación y letra, un submazo por unidad, tarjetas en ambos sentidos y las mismas grabaciones del sitio. Descarga uno y ábrelo en Anki. Una descarga más nueva actualiza tus tarjetas y conserva tu progreso.' },
       };
 
       for (const l of window.LANGUAGES) {

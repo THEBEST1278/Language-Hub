@@ -17,6 +17,7 @@ window.LANGUAGES = [
   { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'], anki: 'Learn-Mandarin-by-Ear.apkg', ankiMB: 20 },
   { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style', anki: 'Learn-Japanese-by-Ear.apkg', ankiMB: 25 },
   { code: 'ko', name: 'Korean', native: '한국어', hello: '안녕하세요', color: '#1d47b5', path: 'Learn-Korean-Pimsleur-Style', also: ['hangul', 'hangeul'], anki: 'Learn-Korean-by-Ear.apkg', ankiMB: 25 },
+  { code: 'id', name: 'Indonesian', native: 'Bahasa Indonesia', hello: 'Halo', color: '#7a3b12', path: 'Learn-Indonesian-Pimsleur-Style', also: ['bahasa', 'bahasa-indonesia'], anki: 'Learn-Indonesian-by-Ear.apkg', ankiMB: 25 },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },

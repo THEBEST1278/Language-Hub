@@ -1,6 +1,8 @@
 aprende-ingles
 ar
 arabic
+bahasa
+bahasa-indonesia
 bangla
 bengali
 bn
@@ -24,6 +26,8 @@ hebrew
 hi
 hindi
 hindustani
+id
+indonesian
 ingles
 israel
 it

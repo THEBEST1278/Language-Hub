@@ -43,6 +43,8 @@ lt
 mandarin
 mandarin-chinese
 masri
+pakistan
+pakistani
 pilipino
 pl
 polish
@@ -63,6 +65,8 @@ tl
 tr
 turkce
 turkish
+ur
+urdu
 vi
 vietnamese
 zh

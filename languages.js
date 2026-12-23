@@ -18,6 +18,7 @@ window.LANGUAGES = [
   { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style', anki: 'Learn-Japanese-by-Ear.apkg', ankiMB: 25 },
   { code: 'ko', name: 'Korean', native: '한국어', hello: '안녕하세요', color: '#1d47b5', path: 'Learn-Korean-Pimsleur-Style', also: ['hangul', 'hangeul'], anki: 'Learn-Korean-by-Ear.apkg', ankiMB: 25 },
   { code: 'id', name: 'Indonesian', native: 'Bahasa Indonesia', hello: 'Halo', color: '#7a3b12', path: 'Learn-Indonesian-Pimsleur-Style', also: ['bahasa', 'bahasa-indonesia'], anki: 'Learn-Indonesian-by-Ear.apkg', ankiMB: 30 },
+  { code: 'th', name: 'Thai', native: 'ไทย', hello: 'สวัสดี', color: '#b5452b', path: 'Learn-Thai-Pimsleur-Style', also: ['thailand', 'siam'], anki: 'Learn-Thai-by-Ear.apkg', ankiMB: 42 },
   { code: 'vi', name: 'Vietnamese', native: 'Tiếng Việt', hello: 'Xin chào', color: '#a81658', path: 'Learn-Vietnamese-Pimsleur-Style', also: ['tieng-viet'], anki: 'Learn-Vietnamese-by-Ear.apkg', ankiMB: 33 },
   { code: 'tl', name: 'Tagalog', native: 'Tagalog', hello: 'Kumusta', color: '#0038a8', path: 'Learn-Tagalog-Pimsleur-Style', also: ['filipino', 'pilipino'], anki: 'Learn-Tagalog-by-Ear.apkg', ankiMB: 30 },
   { code: 'el', name: 'Greek', native: 'Ελληνικά', hello: 'Γεια', color: '#0d5eaf', path: 'Learn-Greek-Pimsleur-Style', also: ['ellinika', 'greece'], anki: 'Learn-Greek-by-Ear.apkg', ankiMB: 33 },

@@ -22,6 +22,8 @@ window.LANGUAGES = [
   { code: 'tl', name: 'Tagalog', native: 'Tagalog', hello: 'Kumusta', color: '#0038a8', path: 'Learn-Tagalog-Pimsleur-Style', also: ['filipino', 'pilipino'], anki: 'Learn-Tagalog-by-Ear.apkg', ankiMB: 30 },
   { code: 'el', name: 'Greek', native: 'Ελληνικά', hello: 'Γεια', color: '#0d5eaf', path: 'Learn-Greek-Pimsleur-Style', also: ['ellinika', 'greece'], anki: 'Learn-Greek-by-Ear.apkg', ankiMB: 33 },
   { code: 'ur', name: 'Urdu', native: 'اردو', hello: 'سلام', color: '#01411c', path: 'Learn-Urdu-Pimsleur-Style', rtl: true, also: ['pakistani', 'pakistan'], anki: 'Learn-Urdu-by-Ear.apkg', ankiMB: 27 },
+  { code: 'fa', name: 'Persian', native: 'فارسی', hello: 'سلام', color: '#00a0a6', path: 'Learn-Persian-Farsi-Pimsleur-Style', rtl: true, also: ['farsi', 'iranian', 'iran'], anki: 'Learn-Persian-by-Ear.apkg', ankiMB: 25 },
+  { code: 'uk', name: 'Ukrainian', native: 'Українська', hello: 'Привіт', color: '#0057b7', path: 'Learn-Ukrainian-Pimsleur-Style', also: ['ukrainska', 'ukraine'], anki: 'Learn-Ukrainian-by-Ear.apkg', ankiMB: 28 },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },

@@ -18,6 +18,8 @@ ellinika
 en
 english
 es
+fa
+farsi
 filipino
 fr
 french
@@ -34,6 +36,8 @@ hindustani
 id
 indonesian
 ingles
+iran
+iranian
 israel
 it
 italian
@@ -49,6 +53,7 @@ mandarin-chinese
 masri
 pakistan
 pakistani
+persian
 pilipino
 pl
 polish
@@ -69,6 +74,10 @@ tl
 tr
 turkce
 turkish
+uk
+ukraine
+ukrainian
+ukrainska
 ur
 urdu
 vi

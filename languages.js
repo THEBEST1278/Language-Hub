@@ -20,6 +20,7 @@ window.LANGUAGES = [
   { code: 'id', name: 'Indonesian', native: 'Bahasa Indonesia', hello: 'Halo', color: '#7a3b12', path: 'Learn-Indonesian-Pimsleur-Style', also: ['bahasa', 'bahasa-indonesia'], anki: 'Learn-Indonesian-by-Ear.apkg', ankiMB: 30 },
   { code: 'vi', name: 'Vietnamese', native: 'Tiếng Việt', hello: 'Xin chào', color: '#a81658', path: 'Learn-Vietnamese-Pimsleur-Style', also: ['tieng-viet'], anki: 'Learn-Vietnamese-by-Ear.apkg', ankiMB: 33 },
   { code: 'tl', name: 'Tagalog', native: 'Tagalog', hello: 'Kumusta', color: '#0038a8', path: 'Learn-Tagalog-Pimsleur-Style', also: ['filipino', 'pilipino'], anki: 'Learn-Tagalog-by-Ear.apkg', ankiMB: 30 },
+  { code: 'el', name: 'Greek', native: 'Ελληνικά', hello: 'Γεια', color: '#0d5eaf', path: 'Learn-Greek-Pimsleur-Style', also: ['ellinika', 'greece'], anki: 'Learn-Greek-by-Ear.apkg', ankiMB: 33 },
   { code: 'ur', name: 'Urdu', native: 'اردو', hello: 'سلام', color: '#01411c', path: 'Learn-Urdu-Pimsleur-Style', rtl: true, also: ['pakistani', 'pakistan'], anki: 'Learn-Urdu-by-Ear.apkg', ankiMB: 27 },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },

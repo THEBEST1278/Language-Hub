@@ -13,6 +13,8 @@ chinese
 de
 egyptian
 egyptian-arabic
+el
+ellinika
 en
 english
 es
@@ -20,6 +22,8 @@ filipino
 fr
 french
 german
+greece
+greek
 hangeul
 hangul
 he

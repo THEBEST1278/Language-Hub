@@ -9,8 +9,11 @@ bn
 brazil
 brazilian
 burundi
+cambodia
+cambodian
 chinese
 de
+dutch
 egyptian
 egyptian-arabic
 el
@@ -21,6 +24,7 @@ es
 fa
 farsi
 filipino
+flemish
 fr
 french
 german
@@ -43,7 +47,9 @@ it
 italian
 ja
 japanese
+khmer
 kirundi
+km
 ko
 korean
 lithuanian
@@ -51,6 +57,8 @@ lt
 mandarin
 mandarin-chinese
 masri
+nederlands
+nl
 pakistan
 pakistani
 persian

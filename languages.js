@@ -33,4 +33,6 @@ window.LANGUAGES = [
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
   { code: 'en', from: 'es', name: 'Inglés', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'], anki: 'Aprende-ingles-de-oido.apkg', ankiMB: 20 },
+  { code: 'pt-es', from: 'es', name: 'Portugués', native: 'Português', nativeLang: 'pt', hello: 'Oi', color: '#00707a', path: 'Aprende-Portugues-Estilo-Pimsleur', title: 'Aprende portugués de oído', also: ['portugues', 'portugués', 'brasil', 'brasileño', 'aprende-portugues'], anki: 'Aprende-portugues-de-oido.apkg', ankiMB: 20 },
+  { code: 'fr-es', from: 'es', name: 'Francés', native: 'Français', nativeLang: 'fr', hello: 'Bonjour', color: '#2447c5', path: 'Aprende-Frances-Estilo-Pimsleur', title: 'Aprende francés de oído', also: ['frances', 'francés', 'aprende-frances'], anki: 'Aprende-frances-de-oido.apkg', ankiMB: 22 },
 ];

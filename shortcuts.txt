@@ -1,4 +1,6 @@
+aprende-frances
 aprende-ingles
+aprende-portugues
 ar
 arabic
 bahasa
@@ -6,6 +8,7 @@ bahasa-indonesia
 bangla
 bengali
 bn
+brasil
 brazil
 brazilian
 burundi
@@ -26,6 +29,8 @@ farsi
 filipino
 flemish
 fr
+fr-es
+frances
 french
 german
 greece
@@ -66,8 +71,10 @@ pilipino
 pl
 polish
 polski
+portugues
 portuguese
 pt
+pt-es
 putonghua
 rn
 ru

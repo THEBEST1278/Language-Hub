@@ -94,7 +94,7 @@
             <b${l.from ? ` lang="${l.from}"` : ''}>${l.name}</b>
             <span class="native" lang="${l.nativeLang || l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.native}</span>
           </span>
-          <span class="greet" lang="${l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.hello}</span>`;
+          <span class="greet" lang="${l.nativeLang || l.code}"${l.rtl ? ' dir="rtl"' : ''}>${l.hello}</span>`;
         a.addEventListener('click', () => store.set(l.code));
         li.append(a);
         list.append(li);

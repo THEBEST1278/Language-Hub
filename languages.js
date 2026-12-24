@@ -32,6 +32,8 @@ window.LANGUAGES = [
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },
   { code: 'ht', name: 'Haitian Creole', native: 'Kreyòl ayisyen', hello: 'Bonjou', color: '#00209f', path: 'Learn-Haitian-Creole-Pimsleur-Style', also: ['haitian-creole', 'haitian', 'creole', 'kreyol', 'haiti', 'ayiti'], anki: 'Learn-Haitian-Creole-by-Ear.apkg', ankiMB: 20 },
   { code: 'gn', name: 'Guaraní', native: "Avañe'ẽ", hello: "Mba'éichapa", color: '#a52a66', path: 'Learn-Guarani-Pimsleur-Style', also: ['guarani', 'paraguay', 'paraguayan', 'avanee'], anki: 'Learn-Guarani-by-Ear.apkg', ankiMB: 20 },
+  { code: 'fi', name: 'Finnish', native: 'Suomi', hello: 'Moi', color: '#0b4a99', path: 'Learn-Finnish-Pimsleur-Style', also: ['suomi', 'finland'], anki: 'Learn-Finnish-by-Ear.apkg', ankiMB: 25 },
+  { code: 'no', name: 'Norwegian', native: 'Norsk', hello: 'Hei', color: '#0d5c56', path: 'Learn-Norwegian-Pimsleur-Style', also: ['norsk', 'norge', 'norway', 'bokmal'], anki: 'Learn-Norwegian-by-Ear.apkg', ankiMB: 25 },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
   { code: 'en', from: 'es', name: 'Inglés', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'], anki: 'Aprende-ingles-de-oido.apkg', ankiMB: 20 },

@@ -12,6 +12,7 @@ bahasa-indonesia
 bangla
 bengali
 bn
+bokmal
 brasil
 brazil
 brazilian
@@ -31,7 +32,10 @@ english
 es
 fa
 farsi
+fi
 filipino
+finland
+finnish
 flemish
 fr
 fr-es
@@ -79,6 +83,11 @@ mandarin-chinese
 masri
 nederlands
 nl
+no
+norge
+norsk
+norway
+norwegian
 pakistan
 pakistani
 paraguay
@@ -99,6 +108,7 @@ rundi
 russian
 siam
 spanish
+suomi
 sw
 swahili
 tagalog

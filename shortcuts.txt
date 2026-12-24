@@ -1,7 +1,10 @@
+aleman
+aprende-aleman
 aprende-frances
 aprende-guarani
 aprende-ingles
 aprende-italiano
+aprende-japones
 aprende-portugues
 ar
 arabic
@@ -22,6 +25,7 @@ cambodian
 chinese
 creole
 de
+de-es
 dutch
 egyptian
 egyptian-arabic
@@ -69,7 +73,9 @@ it-es
 italian
 italiano
 ja
+ja-es
 japanese
+japones
 khmer
 kirundi
 km
@@ -81,6 +87,8 @@ lt
 mandarin
 mandarin-chinese
 masri
+moldova
+moldovan
 nederlands
 nl
 no
@@ -103,6 +111,10 @@ pt
 pt-es
 putonghua
 rn
+ro
+romana
+romania
+romanian
 ru
 rundi
 russian

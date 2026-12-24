@@ -34,6 +34,7 @@ window.LANGUAGES = [
   { code: 'gn', name: 'Guaraní', native: "Avañe'ẽ", hello: "Mba'éichapa", color: '#a52a66', path: 'Learn-Guarani-Pimsleur-Style', also: ['guarani', 'paraguay', 'paraguayan', 'avanee'], anki: 'Learn-Guarani-by-Ear.apkg', ankiMB: 20 },
   { code: 'fi', name: 'Finnish', native: 'Suomi', hello: 'Moi', color: '#0b4a99', path: 'Learn-Finnish-Pimsleur-Style', also: ['suomi', 'finland'], anki: 'Learn-Finnish-by-Ear.apkg', ankiMB: 25 },
   { code: 'no', name: 'Norwegian', native: 'Norsk', hello: 'Hei', color: '#0d5c56', path: 'Learn-Norwegian-Pimsleur-Style', also: ['norsk', 'norge', 'norway', 'bokmal'], anki: 'Learn-Norwegian-by-Ear.apkg', ankiMB: 25 },
+  { code: 'ro', name: 'Romanian', native: 'Română', hello: 'Bună', color: '#3b3a98', path: 'Learn-Romanian-Pimsleur-Style', also: ['romana', 'romania', 'moldova', 'moldovan'], anki: 'Learn-Romanian-by-Ear.apkg', ankiMB: 24 },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
   { code: 'en', from: 'es', name: 'Inglés', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'], anki: 'Aprende-ingles-de-oido.apkg', ankiMB: 20 },
@@ -41,4 +42,6 @@ window.LANGUAGES = [
   { code: 'fr-es', from: 'es', name: 'Francés', native: 'Français', nativeLang: 'fr', hello: 'Bonjour', color: '#2447c5', path: 'Aprende-Frances-Estilo-Pimsleur', title: 'Aprende francés de oído', also: ['frances', 'francés', 'aprende-frances'], anki: 'Aprende-frances-de-oido.apkg', ankiMB: 22 },
   { code: 'it-es', from: 'es', name: 'Italiano', native: 'Italiano', nativeLang: 'it', hello: 'Ciao', color: '#4a6a1c', path: 'Aprende-Italiano-Estilo-Pimsleur', title: 'Aprende italiano de oído', also: ['italiano', 'aprende-italiano'], anki: 'Aprende-italiano-de-oido.apkg', ankiMB: 23 },
   { code: 'gn-es', from: 'es', name: 'Guaraní', native: "Avañe'ẽ", nativeLang: 'gn', hello: "Mba'éichapa", color: '#9c3f22', path: 'Aprende-Guarani-Estilo-Pimsleur', title: 'Aprende guaraní de oído', also: ['aprende-guarani'], anki: 'Aprende-guarani-de-oido.apkg', ankiMB: 20 },
+  { code: 'de-es', from: 'es', name: 'Alemán', native: 'Deutsch', nativeLang: 'de', hello: 'Hallo', color: '#4b5058', path: 'Aprende-Aleman-Estilo-Pimsleur', title: 'Aprende alemán de oído', also: ['aleman', 'alemán', 'aprende-aleman'], anki: 'Aprende-aleman-de-oido.apkg', ankiMB: 24 },
+  { code: 'ja-es', from: 'es', name: 'Japonés', native: '日本語', nativeLang: 'ja', hello: 'こんにちは', color: '#2f5a3a', path: 'Aprende-Japones-Estilo-Pimsleur', title: 'Aprende japonés de oído', also: ['japones', 'japonés', 'aprende-japones'], anki: 'Aprende-japones-de-oido.apkg', ankiMB: 27 },
 ];

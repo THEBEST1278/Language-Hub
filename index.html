@@ -108,7 +108,9 @@
         const a = document.createElement('a');
         a.href = `https://github.com/THEBEST1278/${l.path}/releases/download/anki/${l.anki}`;
         a.style.setProperty('--c', l.color);
-        a.innerHTML = `<img src="icons/${l.code}.png" alt="" width="28" height="28" loading="lazy"><span${l.from ? ` lang="${l.from}"` : ''}>${l.name}</span><small>${l.ankiMB} MB</small>`;
+        // Two decks with the same name (Guaraní, taught in English and in Spanish): say which is which.
+        const twin = window.LANGUAGES.some(o => o !== l && o.name === l.name);
+        a.innerHTML = `<img src="icons/${l.code}.png" alt="" width="28" height="28" loading="lazy"><span${l.from ? ` lang="${l.from}"` : ''}>${l.name}</span><small>${l.ankiMB} MB${twin ? (l.from ? ' · en español' : ' · in English') : ''}</small>`;
         li.append(a);
         decks.append(li);
       }

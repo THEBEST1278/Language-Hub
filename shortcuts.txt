@@ -1,9 +1,11 @@
 aprende-frances
+aprende-guarani
 aprende-ingles
 aprende-italiano
 aprende-portugues
 ar
 arabic
+avanee
 ayiti
 bahasa
 bahasa-indonesia
@@ -36,8 +38,11 @@ fr-es
 frances
 french
 german
+gn
+gn-es
 greece
 greek
+guarani
 haiti
 haitian
 haitian-creole
@@ -76,6 +81,8 @@ nederlands
 nl
 pakistan
 pakistani
+paraguay
+paraguayan
 persian
 pilipino
 pl

@@ -121,8 +121,13 @@ russian
 siam
 spanish
 suomi
+sv
+svenska
+sverige
 sw
 swahili
+sweden
+swedish
 tagalog
 th
 thai

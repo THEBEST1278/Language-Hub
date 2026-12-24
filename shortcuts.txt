@@ -1,6 +1,7 @@
 aleman
 aprende-aleman
 aprende-catalan
+aprende-chino
 aprende-coreano
 aprende-frances
 aprende-guarani
@@ -29,6 +30,8 @@ cantonese
 catala
 catalan
 chinese
+chino
+chino-mandarin
 coreano
 creole
 de
@@ -140,7 +143,11 @@ sw
 swahili
 sweden
 swedish
+ta
 tagalog
+tamil
+tamil-nadu
+tamizh
 th
 thai
 thailand
@@ -159,3 +166,4 @@ vi
 vietnamese
 yue
 zh
+zh-es

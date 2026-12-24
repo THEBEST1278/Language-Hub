@@ -13,6 +13,7 @@ window.LANGUAGES = [
   { code: 'pl', name: 'Polish', native: 'Polski', hello: 'Cześć', color: '#c0102c', path: 'Learn-Polish-Pimsleur-Style', also: ['polski'], anki: 'Learn-Polish-by-Ear.apkg', ankiMB: 25 },
   { code: 'hi', name: 'Hindi', native: 'हिंदी', hello: 'नमस्ते', color: '#c2410c', path: 'Learn-Hindi-Pimsleur-Style', also: ['hindustani'], anki: 'Learn-Hindi-by-Ear.apkg', ankiMB: 30 },
   { code: 'bn', name: 'Bengali', native: 'বাংলা', hello: 'নমস্কার', color: '#006a4e', path: 'Learn-Bengali-Pimsleur-Style', also: ['bangla'], anki: 'Learn-Bengali-by-Ear.apkg', ankiMB: 25 },
+  { code: 'ta', name: 'Tamil', native: 'தமிழ்', hello: 'வணக்கம்', color: '#8f1d3a', path: 'Learn-Tamil-Pimsleur-Style', also: ['tamizh', 'tamil-nadu'], anki: 'Learn-Tamil-by-Ear.apkg', ankiMB: 22 },
   { code: 'ar', name: 'Egyptian Arabic', native: 'مَصْري', hello: 'أهْلًا', color: '#006c35', path: 'Learn-Arabic-Pimsleur-Style', rtl: true, also: ['arabic', 'egyptian', 'masri'], anki: 'Learn-Egyptian-Arabic-by-Ear.apkg', ankiMB: 30 },
   { code: 'tr', name: 'Turkish', native: 'Türkçe', hello: 'Merhaba', color: '#c4161c', path: 'Learn-Turkish-Pimsleur-Style', also: ['turkce', 'türkçe'], anki: 'Learn-Turkish-by-Ear.apkg', ankiMB: 25 },
   { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'], anki: 'Learn-Mandarin-by-Ear.apkg', ankiMB: 20 },
@@ -48,4 +49,5 @@ window.LANGUAGES = [
   { code: 'ja-es', from: 'es', name: 'Japonés', native: '日本語', nativeLang: 'ja', hello: 'こんにちは', color: '#2f5a3a', path: 'Aprende-Japones-Estilo-Pimsleur', title: 'Aprende japonés de oído', also: ['japones', 'japonés', 'aprende-japones'], anki: 'Aprende-japones-de-oido.apkg', ankiMB: 27 },
   { code: 'ca', from: 'es', name: 'Catalán', native: 'Català', nativeLang: 'ca', hello: 'Bon dia', color: '#7a1733', path: 'Aprende-Catalan-Estilo-Pimsleur', title: 'Aprende catalán de oído', also: ['catalan', 'catalán', 'catala', 'aprende-catalan'], anki: 'Aprende-catalan-de-oido.apkg', ankiMB: 26 },
   { code: 'ko-es', from: 'es', name: 'Coreano', native: '한국어', nativeLang: 'ko', hello: '안녕', color: '#8c2f8f', path: 'Aprende-Coreano-Estilo-Pimsleur', title: 'Aprende coreano de oído', also: ['coreano', 'aprende-coreano'], anki: 'Aprende-coreano-de-oido.apkg', ankiMB: 29 },
+  { code: 'zh-es', from: 'es', name: 'Chino mandarín', native: '中文', nativeLang: 'zh', hello: '你好', color: '#8a5a00', path: 'Aprende-Chino-Mandarin-Estilo-Pimsleur', title: 'Aprende chino mandarín de oído', also: ['chino', 'chino-mandarin', 'aprende-chino'], anki: 'Aprende-chino-mandarin-de-oido.apkg', ankiMB: 20 },
 ];

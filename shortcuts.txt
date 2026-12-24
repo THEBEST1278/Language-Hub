@@ -1,9 +1,11 @@
 aleman
 aprende-aleman
+aprende-catalan
 aprende-frances
 aprende-guarani
 aprende-ingles
 aprende-italiano
+aprende-japones
 aprende-portugues
 ar
 arabic
@@ -19,8 +21,11 @@ brasil
 brazil
 brazilian
 burundi
+ca
 cambodia
 cambodian
+catala
+catalan
 chinese
 creole
 de
@@ -72,7 +77,9 @@ it-es
 italian
 italiano
 ja
+ja-es
 japanese
+japones
 khmer
 kirundi
 km
@@ -84,6 +91,8 @@ lt
 mandarin
 mandarin-chinese
 masri
+moldova
+moldovan
 nederlands
 nl
 no
@@ -106,6 +115,10 @@ pt
 pt-es
 putonghua
 rn
+ro
+romana
+romania
+romanian
 ru
 rundi
 russian

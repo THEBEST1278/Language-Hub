@@ -1,6 +1,7 @@
 aleman
 aprende-aleman
 aprende-catalan
+aprende-coreano
 aprende-frances
 aprende-guarani
 aprende-ingles
@@ -27,6 +28,7 @@ cambodian
 catala
 catalan
 chinese
+coreano
 creole
 de
 de-es
@@ -84,6 +86,7 @@ khmer
 kirundi
 km
 ko
+ko-es
 korean
 kreyol
 lithuanian

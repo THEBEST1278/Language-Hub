@@ -1,3 +1,5 @@
+aleman
+aprende-aleman
 aprende-frances
 aprende-guarani
 aprende-ingles
@@ -22,6 +24,7 @@ cambodian
 chinese
 creole
 de
+de-es
 dutch
 egyptian
 egyptian-arabic
@@ -109,8 +112,13 @@ russian
 siam
 spanish
 suomi
+sv
+svenska
+sverige
 sw
 swahili
+sweden
+swedish
 tagalog
 th
 thai

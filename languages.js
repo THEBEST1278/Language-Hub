@@ -34,7 +34,7 @@ window.LANGUAGES = [
   { code: 'gn', name: 'Guaraní', native: "Avañe'ẽ", hello: "Mba'éichapa", color: '#a52a66', path: 'Learn-Guarani-Pimsleur-Style', also: ['guarani', 'paraguay', 'paraguayan', 'avanee'], anki: 'Learn-Guarani-by-Ear.apkg', ankiMB: 20 },
   { code: 'fi', name: 'Finnish', native: 'Suomi', hello: 'Moi', color: '#0b4a99', path: 'Learn-Finnish-Pimsleur-Style', also: ['suomi', 'finland'], anki: 'Learn-Finnish-by-Ear.apkg', ankiMB: 25 },
   { code: 'no', name: 'Norwegian', native: 'Norsk', hello: 'Hei', color: '#0d5c56', path: 'Learn-Norwegian-Pimsleur-Style', also: ['norsk', 'norge', 'norway', 'bokmal'], anki: 'Learn-Norwegian-by-Ear.apkg', ankiMB: 25 },
-  { code: 'sv', name: 'Swedish', native: 'Svenska', hello: 'Hej', color: '#005293', path: 'Learn-Swedish-Pimsleur-Style', also: ['svenska', 'sweden', 'sverige'], anki: 'Learn-Swedish-by-Ear.apkg', ankiMB: 25 },
+  { code: 'sv', name: 'Swedish', native: 'Svenska', hello: 'Hej', color: '#005293', path: 'Learn-Swedish-Pimsleur-Style', also: ['svenska', 'sweden', 'sverige'], anki: 'Learn-Swedish-by-Ear.apkg', ankiMB: 28 },
   { code: 'ro', name: 'Romanian', native: 'Română', hello: 'Bună', color: '#3b3a98', path: 'Learn-Romanian-Pimsleur-Style', also: ['romana', 'romania', 'moldova', 'moldovan'], anki: 'Learn-Romanian-by-Ear.apkg', ankiMB: 24 },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.

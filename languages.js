@@ -16,6 +16,7 @@ window.LANGUAGES = [
   { code: 'ar', name: 'Egyptian Arabic', native: 'مَصْري', hello: 'أهْلًا', color: '#006c35', path: 'Learn-Arabic-Pimsleur-Style', rtl: true, also: ['arabic', 'egyptian', 'masri'], anki: 'Learn-Egyptian-Arabic-by-Ear.apkg', ankiMB: 30 },
   { code: 'tr', name: 'Turkish', native: 'Türkçe', hello: 'Merhaba', color: '#c4161c', path: 'Learn-Turkish-Pimsleur-Style', also: ['turkce', 'türkçe'], anki: 'Learn-Turkish-by-Ear.apkg', ankiMB: 25 },
   { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'], anki: 'Learn-Mandarin-by-Ear.apkg', ankiMB: 20 },
+  { code: 'yue', name: 'Cantonese', native: '廣東話', hello: '你好', color: '#00695c', path: 'Learn-Cantonese-Pimsleur-Style', also: ['hong-kong', 'hongkong', 'guangdong', 'jyutping'], anki: 'Learn-Cantonese-by-Ear.apkg', ankiMB: 28 },
   { code: 'ja', name: 'Japanese', native: '日本語', hello: 'こんにちは', color: '#bc002d', path: 'Learn-Japanese-Pimsleur-Style', anki: 'Learn-Japanese-by-Ear.apkg', ankiMB: 25 },
   { code: 'ko', name: 'Korean', native: '한국어', hello: '안녕하세요', color: '#1d47b5', path: 'Learn-Korean-Pimsleur-Style', also: ['hangul', 'hangeul'], anki: 'Learn-Korean-by-Ear.apkg', ankiMB: 25 },
   { code: 'id', name: 'Indonesian', native: 'Bahasa Indonesia', hello: 'Halo', color: '#7a3b12', path: 'Learn-Indonesian-Pimsleur-Style', also: ['bahasa', 'bahasa-indonesia'], anki: 'Learn-Indonesian-by-Ear.apkg', ankiMB: 30 },

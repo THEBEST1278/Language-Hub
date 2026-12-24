@@ -1,8 +1,10 @@
 aprende-frances
 aprende-ingles
+aprende-italiano
 aprende-portugues
 ar
 arabic
+ayiti
 bahasa
 bahasa-indonesia
 bangla
@@ -15,6 +17,7 @@ burundi
 cambodia
 cambodian
 chinese
+creole
 de
 dutch
 egyptian
@@ -35,6 +38,9 @@ french
 german
 greece
 greek
+haiti
+haitian
+haitian-creole
 hangeul
 hangul
 he
@@ -42,6 +48,7 @@ hebrew
 hi
 hindi
 hindustani
+ht
 id
 indonesian
 ingles
@@ -49,7 +56,9 @@ iran
 iranian
 israel
 it
+it-es
 italian
+italiano
 ja
 japanese
 khmer
@@ -57,6 +66,7 @@ kirundi
 km
 ko
 korean
+kreyol
 lithuanian
 lt
 mandarin

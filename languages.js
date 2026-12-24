@@ -30,9 +30,11 @@ window.LANGUAGES = [
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },
+  { code: 'ht', name: 'Haitian Creole', native: 'Kreyòl ayisyen', hello: 'Bonjou', color: '#00209f', path: 'Learn-Haitian-Creole-Pimsleur-Style', also: ['haitian-creole', 'haitian', 'creole', 'kreyol', 'haiti', 'ayiti'], anki: 'Learn-Haitian-Creole-by-Ear.apkg', ankiMB: 20 },
   { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
   { code: 'en', from: 'es', name: 'Inglés', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'], anki: 'Aprende-ingles-de-oido.apkg', ankiMB: 20 },
   { code: 'pt-es', from: 'es', name: 'Portugués', native: 'Português', nativeLang: 'pt', hello: 'Oi', color: '#00707a', path: 'Aprende-Portugues-Estilo-Pimsleur', title: 'Aprende portugués de oído', also: ['portugues', 'portugués', 'brasil', 'brasileño', 'aprende-portugues'], anki: 'Aprende-portugues-de-oido.apkg', ankiMB: 20 },
   { code: 'fr-es', from: 'es', name: 'Francés', native: 'Français', nativeLang: 'fr', hello: 'Bonjour', color: '#2447c5', path: 'Aprende-Frances-Estilo-Pimsleur', title: 'Aprende francés de oído', also: ['frances', 'francés', 'aprende-frances'], anki: 'Aprende-frances-de-oido.apkg', ankiMB: 22 },
+  { code: 'it-es', from: 'es', name: 'Italiano', native: 'Italiano', nativeLang: 'it', hello: 'Ciao', color: '#4a6a1c', path: 'Aprende-Italiano-Estilo-Pimsleur', title: 'Aprende italiano de oído', also: ['italiano', 'aprende-italiano'], anki: 'Aprende-italiano-de-oido.apkg', ankiMB: 23 },
 ];

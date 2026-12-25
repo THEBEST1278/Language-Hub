@@ -3,6 +3,9 @@ am
 amarinya
 amharic
 andhra
+anglais
+apprendre-anglais
+aprenda-ingles
 aprende-aleman
 aprende-arabe
 aprende-catalan
@@ -68,6 +71,11 @@ el
 el-es
 ellinika
 en
+en-de
+en-fr
+en-pt
+englisch
+englisch-lernen
 english
 es
 ethiopia
@@ -115,6 +123,7 @@ hungary
 id
 indonesian
 ingles
+ingles-pt
 iran
 iranian
 israel

@@ -1,4 +1,5 @@
 aleman
+andhra
 aprende-aleman
 aprende-catalan
 aprende-chino
@@ -9,6 +10,7 @@ aprende-ingles
 aprende-italiano
 aprende-japones
 aprende-portugues
+aprende-ruso
 ar
 arabic
 avanee
@@ -29,11 +31,16 @@ cambodian
 cantonese
 catala
 catalan
+cesky
+cestina
 chinese
 chino
 chino-mandarin
 coreano
 creole
+cs
+czech
+czechia
 de
 de-es
 dutch
@@ -75,6 +82,9 @@ hindustani
 hong-kong
 hongkong
 ht
+hu
+hungarian
+hungary
 id
 indonesian
 ingles
@@ -99,11 +109,15 @@ korean
 kreyol
 lithuanian
 lt
+magyar
+maharashtra
 mandarin
 mandarin-chinese
+marathi
 masri
 moldova
 moldovan
+mr
 nederlands
 nl
 no
@@ -131,7 +145,9 @@ romana
 romania
 romanian
 ru
+ru-es
 rundi
+ruso
 russian
 siam
 spanish
@@ -148,6 +164,9 @@ tagalog
 tamil
 tamil-nadu
 tamizh
+te
+telangana
+telugu
 th
 thai
 thailand

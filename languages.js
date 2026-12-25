@@ -20,7 +20,7 @@ window.LANGUAGES = [
   { code: 'ne', name: 'Nepali', native: 'नेपाली', hello: 'नमस्ते', color: '#a01c4b', path: 'Learn-Nepali-Pimsleur-Style', also: ['nepal'], anki: 'Learn-Nepali-by-Ear.apkg', ankiMB: 26 },
   { code: 'ta', name: 'Tamil', native: 'தமிழ்', hello: 'வணக்கம்', color: '#8f1d3a', path: 'Learn-Tamil-Pimsleur-Style', also: ['tamizh', 'tamil-nadu'], anki: 'Learn-Tamil-by-Ear.apkg', ankiMB: 22 },
   { code: 'te', name: 'Telugu', native: 'తెలుగు', hello: 'నమస్కారం', color: '#0b7285', path: 'Learn-Telugu-Pimsleur-Style', also: ['andhra', 'telangana'], anki: 'Learn-Telugu-by-Ear.apkg', ankiMB: 22 },
-  { code: 'ml', name: 'Malayalam', native: 'മലയാളം', hello: 'നമസ്കാരം', color: '#2e6b12', path: 'Learn-Malayalam-Pimsleur-Style', also: ['kerala'], anki: 'Learn-Malayalam-by-Ear.apkg', ankiMB: 25 },
+  { code: 'ml', name: 'Malayalam', native: 'മലയാളം', hello: 'നമസ്കാരം', color: '#2e6b12', path: 'Learn-Malayalam-Pimsleur-Style', also: ['kerala'], anki: 'Learn-Malayalam-by-Ear.apkg', ankiMB: 26 },
   { code: 'ar', name: 'Egyptian Arabic', native: 'مَصْري', hello: 'أهْلًا', color: '#006c35', path: 'Learn-Arabic-Pimsleur-Style', rtl: true, also: ['arabic', 'egyptian', 'masri'], anki: 'Learn-Egyptian-Arabic-by-Ear.apkg', ankiMB: 30 },
   { code: 'tr', name: 'Turkish', native: 'Türkçe', hello: 'Merhaba', color: '#c4161c', path: 'Learn-Turkish-Pimsleur-Style', also: ['turkce', 'türkçe'], anki: 'Learn-Turkish-by-Ear.apkg', ankiMB: 25 },
   { code: 'zh', name: 'Mandarin Chinese', native: '中文', hello: '你好', color: '#c8102e', path: 'Learn-Mandarin-Chinese-Pimsleur-Style', also: ['chinese', 'putonghua'], anki: 'Learn-Mandarin-by-Ear.apkg', ankiMB: 20 },

@@ -47,8 +47,13 @@ creole
 cs
 czech
 czechia
+da
+danish
+danmark
+dansk
 de
 de-es
+denmark
 dutch
 egipcio
 egipto

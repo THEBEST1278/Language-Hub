@@ -138,7 +138,10 @@
       const fromButtons = document.querySelectorAll('.from button');
       const saved = fromStore.get();
       const browser = (navigator.language || '').slice(0, 2).toLowerCase();
-      let from = UI[saved] ? saved : UI[browser] ? browser : 'en';
+      // A language shows up once it has a course of its own.
+      const has = f => !!UI[f] && window.LANGUAGES.some(l => fromOf(l) === f);
+      for (const b of fromButtons) b.hidden = !has(b.dataset.from);
+      let from = has(saved) ? saved : has(browser) ? browser : 'en';
       const filter = () => {
         const q = search.value.trim().toLowerCase();
         let shown = 0;

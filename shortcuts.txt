@@ -5,7 +5,6 @@ amharic
 andhra
 anglais
 apprendre-anglais
-aprenda-ingles
 aprende-aleman
 aprende-arabe
 aprende-catalan
@@ -73,7 +72,6 @@ ellinika
 en
 en-de
 en-fr
-en-pt
 englisch
 englisch-lernen
 english
@@ -123,7 +121,6 @@ hungary
 id
 indonesian
 ingles
-ingles-pt
 iran
 iranian
 israel

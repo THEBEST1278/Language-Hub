@@ -35,6 +35,7 @@ window.LANGUAGES = [
   { code: 'uk', name: 'Ukrainian', native: 'Українська', hello: 'Привіт', color: '#0057b7', path: 'Learn-Ukrainian-Pimsleur-Style', also: ['ukrainska', 'ukraine'], anki: 'Learn-Ukrainian-by-Ear.apkg', ankiMB: 28 },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },
+  { code: 'am', name: 'Amharic', native: 'አማርኛ', hello: 'ሰላም', color: '#6b6000', path: 'Learn-Amharic-Pimsleur-Style', also: ['ethiopia', 'ethiopian', 'amarinya'], anki: 'Learn-Amharic-by-Ear.apkg', ankiMB: 25 },
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },
   { code: 'ht', name: 'Haitian Creole', native: 'Kreyòl ayisyen', hello: 'Bonjou', color: '#00209f', path: 'Learn-Haitian-Creole-Pimsleur-Style', also: ['haitian-creole', 'haitian', 'creole', 'kreyol', 'haiti', 'ayiti'], anki: 'Learn-Haitian-Creole-by-Ear.apkg', ankiMB: 20 },
   { code: 'gn', name: 'Guaraní', native: "Avañe'ẽ", hello: "Mba'éichapa", color: '#a52a66', path: 'Learn-Guarani-Pimsleur-Style', also: ['guarani', 'paraguay', 'paraguayan', 'avanee'], anki: 'Learn-Guarani-by-Ear.apkg', ankiMB: 20 },

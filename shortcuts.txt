@@ -1,4 +1,7 @@
 aleman
+am
+amarinya
+amharic
 andhra
 aprende-aleman
 aprende-catalan
@@ -51,6 +54,8 @@ ellinika
 en
 english
 es
+ethiopia
+ethiopian
 fa
 farsi
 fi

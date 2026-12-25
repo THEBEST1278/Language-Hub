@@ -4,6 +4,7 @@ amarinya
 amharic
 andhra
 aprende-aleman
+aprende-arabe
 aprende-catalan
 aprende-chino
 aprende-coreano
@@ -15,6 +16,8 @@ aprende-japones
 aprende-portugues
 aprende-ruso
 ar
+ar-es
+arabe
 arabic
 avanee
 ayiti
@@ -47,6 +50,8 @@ czechia
 de
 de-es
 dutch
+egipcio
+egipto
 egyptian
 egyptian-arabic
 el

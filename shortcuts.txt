@@ -87,7 +87,9 @@ en-pt
 englisch
 englisch-lernen
 english
+eo
 es
+esperanto
 ethiopia
 ethiopian
 fa

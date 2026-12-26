@@ -48,7 +48,7 @@ window.LANGUAGES = [
   { code: 'rn', name: 'Kirundi', native: 'Ikirundi', hello: 'Amahoro', color: '#1eb53a', path: 'Learn-Kirundi-Pimsleur-Style', also: ['burundi', 'rundi'], anki: 'Learn-Kirundi-by-Ear.apkg', ankiMB: 15 },
   { code: 'ht', name: 'Haitian Creole', native: 'Kreyòl ayisyen', hello: 'Bonjou', color: '#00209f', path: 'Learn-Haitian-Creole-Pimsleur-Style', also: ['haitian-creole', 'haitian', 'creole', 'kreyol', 'haiti', 'ayiti'], anki: 'Learn-Haitian-Creole-by-Ear.apkg', ankiMB: 20 },
   { code: 'gn', name: 'Guaraní', native: "Avañe'ẽ", hello: "Mba'éichapa", color: '#a52a66', path: 'Learn-Guarani-Pimsleur-Style', also: ['guarani', 'paraguay', 'paraguayan', 'avanee'], anki: 'Learn-Guarani-by-Ear.apkg', ankiMB: 20 },
-  { code: 'eo', name: 'Esperanto', native: 'Esperanto', hello: 'Saluton', color: '#2f7d1f', path: 'Learn-Esperanto-Pimsleur-Style', anki: 'Learn-Esperanto-by-Ear.apkg', ankiMB: 25 },
+  { code: 'eo', name: 'Esperanto', native: 'Esperanto', hello: 'Saluton', color: '#2f7d1f', path: 'Learn-Esperanto-Pimsleur-Style', anki: 'Learn-Esperanto-by-Ear.apkg', ankiMB: 29 },
   { code: 'fi', name: 'Finnish', native: 'Suomi', hello: 'Moi', color: '#0b4a99', path: 'Learn-Finnish-Pimsleur-Style', also: ['suomi', 'finland'], anki: 'Learn-Finnish-by-Ear.apkg', ankiMB: 25 },
   { code: 'no', name: 'Norwegian', native: 'Norsk', hello: 'Hei', color: '#0d5c56', path: 'Learn-Norwegian-Pimsleur-Style', also: ['norsk', 'norge', 'norway', 'bokmal'], anki: 'Learn-Norwegian-by-Ear.apkg', ankiMB: 25 },
   { code: 'sv', name: 'Swedish', native: 'Svenska', hello: 'Hej', color: '#005293', path: 'Learn-Swedish-Pimsleur-Style', also: ['svenska', 'sweden', 'sverige'], anki: 'Learn-Swedish-by-Ear.apkg', ankiMB: 28 },

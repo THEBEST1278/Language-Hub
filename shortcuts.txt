@@ -7,6 +7,8 @@ amharic
 andhra
 anglais
 apprendre-anglais
+apprendre-espagnol
+aprenda-espanhol
 aprenda-ingles
 aprende-aleman
 aprende-arabe
@@ -89,6 +91,11 @@ englisch-lernen
 english
 eo
 es
+es-de
+es-fr
+es-pt
+espagnol
+espanhol
 esperanto
 ethiopia
 ethiopian
@@ -103,6 +110,7 @@ fr
 fr-es
 frances
 french
+georgian
 german
 gn
 gn-es
@@ -135,12 +143,17 @@ ht
 hu
 hungarian
 hungary
+iceland
+icelandic
 id
 indonesian
 ingles
 ingles-pt
 iran
 iranian
+is
+island
+islenska
 israel
 it
 it-es
@@ -151,6 +164,8 @@ ja-es
 japanese
 japones
 jyutping
+ka
+kartuli
 kerala
 khmer
 kirundi
@@ -211,10 +226,13 @@ ru-es
 rundi
 ruso
 russian
+sakartvelo
 serbia
 serbian
 siam
 south-africa
+spanisch
+spanisch-lernen
 spanish
 sr
 srpski
@@ -231,6 +249,7 @@ tagalog
 tamil
 tamil-nadu
 tamizh
+tbilisi
 te
 telangana
 telugu

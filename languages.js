@@ -4,7 +4,7 @@
 // from: the language the course is taught in, which picks its group on the hub ('en' when left out).
 window.LANGUAGES = [
   { code: 'es', name: 'Spanish', native: 'Español', hello: 'Hola', color: '#006847', path: 'Learn-Spanish-Pimsleur-Style', anki: 'Learn-Spanish-by-Ear.apkg', ankiMB: 29 },
-  { code: 'fr', name: 'French', native: 'Français', hello: 'Bonjour', color: '#1f4bb4', path: 'Learn-French-Pimsleur-Style', anki: 'Learn-French-by-Ear.apkg', ankiMB: 20 },
+  { code: 'fr', name: 'French', native: 'Français', hello: 'Bonjour', color: '#1f4bb4', path: 'Learn-French-Pimsleur-Style', anki: 'Learn-French-by-Ear.apkg', ankiMB: 33 },
   { code: 'de', name: 'German', native: 'Deutsch', hello: 'Hallo', color: '#1a1a1a', path: 'Learn-German-Pimsleur-Style', anki: 'Learn-German-by-Ear.apkg', ankiMB: 25 },
   { code: 'nl', name: 'Dutch', native: 'Nederlands', hello: 'Hallo', color: '#bd4500', path: 'Learn-Dutch-Pimsleur-Style', also: ['nederlands', 'flemish'], anki: 'Learn-Dutch-by-Ear.apkg', ankiMB: 25 },
   { code: 'af', name: 'Afrikaans', native: 'Afrikaans', hello: 'Môre', color: '#a8481c', path: 'Learn-Afrikaans-Pimsleur-Style', also: ['south-africa'], anki: 'Learn-Afrikaans-by-Ear.apkg', ankiMB: 25 },

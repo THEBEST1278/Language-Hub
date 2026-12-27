@@ -42,7 +42,7 @@ window.LANGUAGES = [
   { code: 'ur', name: 'Urdu', native: 'اردو', hello: 'سلام', color: '#01411c', path: 'Learn-Urdu-Pimsleur-Style', rtl: true, also: ['pakistani', 'pakistan'], anki: 'Learn-Urdu-by-Ear.apkg', ankiMB: 27 },
   { code: 'fa', name: 'Persian', native: 'فارسی', hello: 'سلام', color: '#00a0a6', path: 'Learn-Persian-Farsi-Pimsleur-Style', rtl: true, also: ['farsi', 'iranian', 'iran'], anki: 'Learn-Persian-by-Ear.apkg', ankiMB: 25 },
   { code: 'uk', name: 'Ukrainian', native: 'Українська', hello: 'Привіт', color: '#0057b7', path: 'Learn-Ukrainian-Pimsleur-Style', also: ['ukrainska', 'ukraine'], anki: 'Learn-Ukrainian-by-Ear.apkg', ankiMB: 28 },
-  { code: 'ka', name: 'Georgian', native: 'ქართული', hello: 'სალამი', color: '#6d2a4f', path: 'learn-georgian-pimsleur-style', also: ['kartuli', 'sakartvelo', 'tbilisi'], anki: 'Learn-Georgian-by-Ear.apkg', ankiMB: 25 },
+  { code: 'ka', name: 'Georgian', native: 'ქართული', hello: 'სალამი', color: '#6d2a4f', path: 'learn-georgian-pimsleur-style', also: ['kartuli', 'sakartvelo', 'tbilisi'], anki: 'Learn-Georgian-by-Ear.apkg', ankiMB: 27 },
   { code: 'he', name: 'Hebrew', native: 'עברית', hello: 'שָׁלוֹם', color: '#1f4fa3', path: 'Hebrew-Learning-Pimsleur-style', rtl: true, also: ['israel'], anki: 'Learn-Hebrew-by-Ear.apkg', ankiMB: 25 },
   { code: 'sw', name: 'Swahili', native: 'Kiswahili', hello: 'Habari', color: '#0a6d9e', path: 'Learn-Swahili-Pimsleur-Style', anki: 'Learn-Swahili-by-Ear.apkg', ankiMB: 25 },
   { code: 'am', name: 'Amharic', native: 'አማርኛ', hello: 'ሰላም', color: '#6b6000', path: 'Learn-Amharic-Pimsleur-Style', also: ['ethiopia', 'ethiopian', 'amarinya'], anki: 'Learn-Amharic-by-Ear.apkg', ankiMB: 25 },

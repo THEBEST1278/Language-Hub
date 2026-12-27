@@ -61,7 +61,7 @@ window.LANGUAGES = [
   { code: 'ga', name: 'Irish', native: 'Gaeilge', hello: 'Dia duit', color: '#22704f', path: 'learn-irish-pimsleur-style', also: ['gaeilge', 'gaelic', 'ireland'], anki: 'Learn-Irish-by-Ear.apkg', ankiMB: 25 },
   { code: 'cy', name: 'Welsh', native: 'Cymraeg', hello: 'Shwmae', color: '#cf3535', path: 'learn-welsh-pimsleur-style', also: ['cymraeg', 'wales', 'cymru'], anki: 'Learn-Welsh-by-Ear.apkg', ankiMB: 27 },
   { code: 'ro', name: 'Romanian', native: 'Română', hello: 'Bună', color: '#3b3a98', path: 'Learn-Romanian-Pimsleur-Style', also: ['romana', 'romania', 'moldova', 'moldovan'], anki: 'Learn-Romanian-by-Ear.apkg', ankiMB: 24 },
-  { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style' },
+  { code: 'lt', name: 'Lithuanian', native: 'Lietuvių', hello: 'Labas', color: '#006a44', path: 'Learn-Lithuanian-Pimsleur-Style', also: ['lietuviu', 'lietuviskai', 'lithuania', 'lietuva'], anki: 'Learn-Lithuanian-by-Ear.apkg', ankiMB: 29 },
   // Courses for Spanish speakers (from: 'es'): shown under Español, with their names in Spanish.
   { code: 'en', from: 'es', name: 'Inglés', native: 'English', nativeLang: 'en', hello: 'Hello', color: '#a4243b', path: 'Aprende-Ingles-Estilo-Pimsleur', title: 'Aprende inglés de oído', also: ['english', 'ingles', 'inglés', 'aprende-ingles'], anki: 'Aprende-ingles-de-oido.apkg', ankiMB: 20 },
   { code: 'pt-es', from: 'es', name: 'Portugués', native: 'Português', nativeLang: 'pt', hello: 'Oi', color: '#00707a', path: 'Aprende-Portugues-Estilo-Pimsleur', title: 'Aprende portugués de oído', also: ['portugues', 'portugués', 'brasil', 'brasileño', 'aprende-portugues'], anki: 'Aprende-portugues-de-oido.apkg', ankiMB: 20 },

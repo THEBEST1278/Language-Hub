@@ -191,6 +191,10 @@ korean
 kosovo
 kreyol
 learn-catalan
+lietuva
+lietuviskai
+lietuviu
+lithuania
 lithuanian
 lt
 magyar

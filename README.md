@@ -14,7 +14,7 @@ and you go to its course; each course is its own repository and its own site.
 
 ## Anki decks
 
-Every course except Lithuanian is also an Anki deck, built by a workflow in the course's own repository and published on its GitHub release `anki`. The hub lists them under **Anki decks**, from the `anki` field in `languages.js`.
+Every course is also an Anki deck, built by a workflow in the course's own repository and published on its GitHub release `anki`. The hub lists them under **Anki decks**, from the `anki` field in `languages.js`.
 
 ## Publishing
 

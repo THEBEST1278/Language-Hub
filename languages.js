@@ -9,7 +9,7 @@ window.LANGUAGES = [
   { code: 'nl', name: 'Dutch', native: 'Nederlands', hello: 'Hallo', color: '#bd4500', path: 'Learn-Dutch-Pimsleur-Style', also: ['nederlands', 'flemish'], anki: 'Learn-Dutch-by-Ear.apkg', ankiMB: 25 },
   { code: 'af', name: 'Afrikaans', native: 'Afrikaans', hello: 'Môre', color: '#a8481c', path: 'Learn-Afrikaans-Pimsleur-Style', also: ['south-africa'], anki: 'Learn-Afrikaans-by-Ear.apkg', ankiMB: 25 },
   { code: 'it', name: 'Italian', native: 'Italiano', hello: 'Ciao', color: '#00813e', path: 'Learn-Italian-Pimsleur-Style', anki: 'Learn-Italian-by-Ear.apkg', ankiMB: 25 },
-  { code: 'pt', name: 'Portuguese', native: 'Português', hello: 'Olá', color: '#0b7a3b', path: 'Portuguese-Learning-Pimsleur-Style', also: ['brazil', 'brazilian'], anki: 'Learn-Portuguese-by-Ear.apkg', ankiMB: 20 },
+  { code: 'pt', name: 'Portuguese', native: 'Português', hello: 'Olá', color: '#0b7a3b', path: 'Portuguese-Learning-Pimsleur-Style', also: ['brazil', 'brazilian'], anki: 'Learn-Portuguese-by-Ear.apkg', ankiMB: 32 },
   { code: 'ca-en', name: 'Catalan', native: 'Català', nativeLang: 'ca', hello: 'Bon dia', color: '#665234', path: 'Learn-Catalan-Pimsleur-Style', also: ['catalonia', 'barcelona', 'learn-catalan'], anki: 'Learn-Catalan-by-Ear.apkg', ankiMB: 24 },
   { code: 'ru', name: 'Russian', native: 'Русский', hello: 'Привет', color: '#1c4a9c', path: 'Learn-Russian-Pimsleur-Style', anki: 'Learn-Russian-by-Ear.apkg', ankiMB: 25 },
   { code: 'pl', name: 'Polish', native: 'Polski', hello: 'Cześć', color: '#c0102c', path: 'Learn-Polish-Pimsleur-Style', also: ['polski'], anki: 'Learn-Polish-by-Ear.apkg', ankiMB: 25 },
